@@ -1,6 +1,5 @@
 import os
 import pandas as pd
-import psycopg2
 from dotenv import load_dotenv
 from sqlalchemy import create_engine,text
 

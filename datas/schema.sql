@@ -22,5 +22,6 @@ CREATE TABLE IF NOT EXISTS fact_weather (
     humidity INT,
     pressure INT,
     wind_speed NUMERIC,
-    clouds INT
+    clouds INT,
+    UNIQUE(city_id, timestamp)
 );
