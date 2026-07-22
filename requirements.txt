@@ -1,0 +1,6 @@
+pandas==2.3.3
+numpy
+sqlalchemy
+psycopg2-binary
+requests
+python-dotenv
