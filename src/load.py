@@ -6,7 +6,15 @@ from sqlalchemy import create_engine,text
 
 load_dotenv()
 
-engine = create_engine(f"postgresql://{os.getenv('PGUSER')}:{os.getenv('PGPASSWORD')}@{os.getenv('PGHOST')}/{os.getenv('PGDATABASE')}?sslmode=require")
+pg_user = os.getenv("PGUSER")
+pg_password = os.getenv("PGPASSWORD")
+pg_host = os.getenv("PGHOST")
+pg_database = os.getenv("PGDATABASE")
+
+if not all([pg_user, pg_password, pg_host, pg_database]):
+    raise ValueError("Missing one or more database environment variables. Check your .env file for PGUSER, PGPASSWORD, PGHOST, PGDATABASE.")
+
+engine = create_engine(f"postgresql://{pg_user}:{pg_password}@{pg_host}/{pg_database}?sslmode=require")
 
 
 def load_data(df:pd.DataFrame):
