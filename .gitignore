@@ -1,1 +1,26 @@
+# Environment files and local secrets
 .env
+.env.*
+!.env.example
+
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Airflow runtime state
+airflow/logs/
+airflow/airflow.cfg
+airflow/*.db
+airflow/*.db-*
+airflow/simple_auth_manager_passwords.json.generated
+
+# Local logs and generated output
+*.log
+all_logs.txt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

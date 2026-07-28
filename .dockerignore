@@ -1,2 +1,26 @@
-__pycache__/
+# Secrets
 .env
+.env.*
+!.env.example
+
+# Version-control and local tooling files
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Airflow runtime state
+airflow/logs/
+airflow/airflow.cfg
+airflow/*.db
+airflow/*.db-*
+airflow/simple_auth_manager_passwords.json.generated
+
+# Generated logs/output
+*.log
+all_logs.txt
