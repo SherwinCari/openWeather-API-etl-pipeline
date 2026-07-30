@@ -99,4 +99,4 @@ Airflow logs, metadata databases, generated configuration, Python caches, and ot
 - [ ] **Power BI** - build interactive dashboards and reports on top of the warehouse for visualizing weather trends and city comparisons
 - [ ] Data quality checks / validation layer before load
 - [ ] Support for additional cities/regions via config file instead of hardcoded lists
-- [ ] Historical backfill support
+- [ ] Make the system live for 24/7 data reports and analysis
